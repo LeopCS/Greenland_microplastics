@@ -1,0 +1,13 @@
+numpy
+pandas
+xarray
+matplotlib
+scipy
+cartopy
+pyproj
+python-dateutil
+copernicusmarine
+opendrift
+roaring-landmask
+netCDF4
+jupyter

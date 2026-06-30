@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+
+# Generated data products
+derived/*.nc
+derived/*.csv
+derived/*.png
+derived/*.pdf
+
+# Downloaded/source datasets
+data/*.nc
+data/*.grib
+data/*.tif
+
+# macOS
+.DS_Store
